@@ -6,7 +6,7 @@ and Volume Shadow Copies (`--vss`) are read through raw disk access.
 
 | | |
 |---|---|
-| **Version** | 2026.11.1 |
+| **Version** | 2027.1.1 |
 | **Download** | [.NET 10](https://download.ericzimmermanstools.com/net/MFTECmd.zip) (recommended) &middot; [.NET Framework 4.7.2](https://download.ericzimmermanstools.com/MFTECmd.zip) |
 | **All tools** | [ericzimmerman.github.io](https://ericzimmerman.github.io) or [Get-ZimmermanTools](https://download.ericzimmermanstools.com/Get-ZimmermanTools.zip), which downloads them all and keeps them current |
 | **Changes** | [ChangeLog](https://ericzimmerman.github.io/changelog/) |
@@ -157,6 +157,10 @@ file names (`--csvf`/`--jsonf` name the $J output).
 |---|---|
 | `0` | Success. Damaged, empty or unknown files are reported but are not a failure |
 | `1` | The tool failed: invalid arguments, a missing file, a file it can't read (access denied, or in use and the raw read also failed, IO errors), or output that can't be written |
+
+## What's new in 2027.1
+
+- Updated libraries.
 
 ## What's new in 2026.11
 
